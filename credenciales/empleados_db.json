@@ -1,0 +1,36 @@
+{
+    "Yoalber Hidalgo": {
+        "cedula": "V-16.789.012",
+        "departamento": "Coordinación Operativa 911"
+    },
+    "Juan Pérez": {
+        "cedula": "V-12.345.678",
+        "departamento": "Despacho de Emergencias 911"
+    },
+    "Deivis Aquino": {
+        "cedula": "V-26.217.866",
+        "departamento": "Tecnologia"
+    },
+    "Daniel Avila": {
+        "cedula": "V-29.887.186",
+        "departamento": "Tecnología"
+    },
+    "Ricardo Benavides": {
+        "cedula": "V-30.851.203",
+        "departamento": "Tecnología"
+    },
+    "luis monsalve": {
+        "cedula": "V-30.124.796",
+        "departamento": "Tecnologia"
+    },
+    "V-29.887.186": {
+        "nombre": "Daniel Alejandro Avila Zambrano",
+        "departamento": "Tecnología",
+        "ruta_carpeta": "Empleados\\V-29.887.186"
+    },
+    "29.887.186": {
+        "nombre": "Daniel Alejandro Avila Zambrano",
+        "departamento": "Tecnología",
+        "ruta_carpeta": "Empleados\\29.887.186"
+    }
+}
